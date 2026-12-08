@@ -5,7 +5,7 @@ on:
     branches: [ "main" ]
 
 env:
-  IMAGE_NAME: Baiyi1986/Lesson8-CICD # <enter-docker-image-name-here>   # Format: <dockerhub_account>/<repo>  Baiyi1986/Lesson8-CICD
+  IMAGE_NAME: baiyi1986/cicd-demo # baiyi1986/lesson8-cicd # <enter-docker-image-name-here>   # Format: <dockerhub_account>/<repo>  Baiyi1986/Lesson8-CICD  <YOUR-DOCKER-USERNAME>/cicd-demo
   IMAGE_TAG: ${{ github.sha }}
 
 jobs:
